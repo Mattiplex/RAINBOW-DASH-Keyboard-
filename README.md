@@ -3,7 +3,7 @@ A MLP theme KEYBOARD !!!
 
 oh yeah , watch me take on this four day challenge to create this keyboard with no experience. (editing matthew here) so keeb got extended but i miss the deadline so im shipping to STARDANCE. oh well stardance has ended also well better luck at fabricate !!!
 
-<img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/aedc2de021e09c3709258496fd006df7548ddd43/photo%20folder%20unlabel/Screenshot%202026-10-20%20165513.png">
+<img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/1b7332c4b9205d1a44f6177844e72960fbe8c67e/photo%20folder%20unlabel/Screenshot%202026-12-19%20205125.png">
 
 # The What,Why and What i learn.  
 ## The WHAT
@@ -18,7 +18,7 @@ CAD is a bit harder for me because im such a perfectionist. but everything gets 
 
 # The PCB 
 
-<img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/aedc2de021e09c3709258496fd006df7548ddd43/photo%20folder%20unlabel/Screenshot%202026-10-20%20165513.png"> <img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/aedc2de021e09c3709258496fd006df7548ddd43/photo%20folder%20unlabel/Screenshot%202026-10-20%20165417.png">
+<img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/1b7332c4b9205d1a44f6177844e72960fbe8c67e/photo%20folder%20unlabel/Screenshot%202026-12-19%20205125.png"> <img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/1b7332c4b9205d1a44f6177844e72960fbe8c67e/photo%20folder%20unlabel/Screenshot%202026-12-19%20205147.png">
 
 # The Case 
 
