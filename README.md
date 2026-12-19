@@ -41,7 +41,7 @@ FUSION FILE:https://files.catbox.moe/et670v.f3z
 
 # ASSEMBLY Video
 
-<img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/13a434b921742fb5bcc9c8514ac6b43cf6ff1055/photo%20folder%20unlabel/rainbowdashkeyboardassembly-ezgif.com-gif-to-apng-converter.png">
+<img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/a8d13b4179d34418a7c91aa7aab34cadb0a7e58f/photo%20folder%20unlabel/newRDassembly-ezgif.com-compress-png.png">
 
 # Time   
 
