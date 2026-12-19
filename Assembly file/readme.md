@@ -9,11 +9,11 @@
 ## Solder on component  
 | No | DESC | quantity |
 | -- | ---- | --- | 
-| 1. | 0805 SMD 100nf capacitor| 20pc |  
+| 1. | 0805 SMD 100nf capacitor| 23pc |  
 | 2. | Kalih Hot Swappable socket | 84pc | 
 | 3. | 330R resistor | 1pc | 
 | 4. | 4700R resistor | 2pc | 
-| 5. | MCP23017 DIP28  | 1pc | 
+| 5. | 74ahct125 soic-14 | 1pc | 
 | 6. | EC11 Rotary Encoder 20mm shaft| 1pc| 
 | 7. | M2 Heatset Insert L 3mm | 8pc | 
 | 8. | M3 Heatset Insert L 3mm | 6pc | 
@@ -23,7 +23,7 @@
 | 12. | SK6812 MINi-E RGB reverse mount | 90pc | 
 | 13. | Third party Pi-Pico with Usb-c | 1pc |
 | 14. | 0.91inch OLED SCREEN | 1pc | 
-| 15. | 1mm transparent acrylic sheet 150*200mm | 1pc |
+| 15.| 74hc595 soic-14 | 3pc | 
 
 ## ACCESSORY (ALIEXPRESS)
 | No | DESC | quantity |
