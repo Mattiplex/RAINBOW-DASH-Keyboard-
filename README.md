@@ -36,7 +36,7 @@ FUSION FILE:https://files.catbox.moe/et670v.f3z
 # README
 3D PRINTING : PRINTING LEGION @raahicheda4 (SG)
 
-<img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/aedc2de021e09c3709258496fd006df7548ddd43/photo%20folder%20unlabel/Screenshot%202026-10-20%20002253.png"> <img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/aedc2de021e09c3709258496fd006df7548ddd43/photo%20folder%20unlabel/Screenshot%202026-10-20%20003000.png">
+<img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/1b488ee0ffdcc36c731409e06e0047a302949d21/photo%20folder%20unlabel/Screenshot%202026-12-19%20223207.png"> <img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/1b488ee0ffdcc36c731409e06e0047a302949d21/photo%20folder%20unlabel/Screenshot%202026-12-19%20223642.png">
 
 
 # ASSEMBLY Video
