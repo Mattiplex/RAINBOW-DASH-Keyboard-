@@ -28,13 +28,11 @@ i used Bottom style mount to house my pcb , since i think it's the most balance 
 * KEYBOARD PLATE : PLA WHITE 
 * CUSTOM Knob : PLA WHITE
 
-## the whole assembly  
-STEP FILE:https://files.catbox.moe/6mzixy.step  
+## the whole assembly ?
 
-FUSION FILE:https://files.catbox.moe/et670v.f3z
+FIND IN CAD FILE !!!
 
-# README
-3D PRINTING : PRINTING LEGION @raahicheda4 (SG)
+## 3D PRINTING : PRINTING LEGION @raahicheda4 (SG)
 
 <img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/1b488ee0ffdcc36c731409e06e0047a302949d21/photo%20folder%20unlabel/Screenshot%202026-12-19%20223207.png"> <img src="https://github.com/Mattiplex/RAINBOW-DASH-Keyboard-/blob/1b488ee0ffdcc36c731409e06e0047a302949d21/photo%20folder%20unlabel/Screenshot%202026-12-19%20223642.png">
 
